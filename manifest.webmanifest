@@ -1,0 +1,9 @@
+{
+  "name": "Mahdi Noori — Portfolio v2",
+  "short_name": "Mahdi Noori",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f7f8fb",
+  "theme_color": "#f7f8fb",
+  "icons": [{"src":"assets/favicon.svg","sizes":"any","type":"image/svg+xml"}]
+}
